@@ -1,22 +1,18 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Klavish
 
-# Run and deploy your AI Studio app
+O'zbekcha (lotin va kirill), ruscha va inglizcha Android klaviaturasi. Gboard uslubida, mavzular tanlanadi.
+Yuqori o'ngdagi mikrofon tugmasi gapirgan so'zingizni yozadi (TinyASR, internetsiz).
 
-This contains everything you need to run your app locally.
+Dasturchi: karnod, https://t.me/karnod55
 
-View your app in AI Studio: https://ai.studio/apps/d41502ad-aa94-493c-89a5-10353c6e60e1
+## Ishlatish
+1. Klavish ilovasini oching: "Klaviaturani yoqish", "Klaviaturani tanlash", "Mikrofonga ruxsat berish".
+2. Klaviaturadagi globus tugmasi tilni almashtiradi (uzoq bosilsa klaviaturalar ro'yxati).
+3. Mikrofon: bir marta bosing, gapiring, yana bosing. Yoki ushlab turib gapirib, qo'yib yuboring.
+4. Palitra tugmasi mavzuni almashtiradi. Harfni uzoq bosib qo'shimcha belgilarni (oʻ, gʻ, ё...) olasiz.
+5. TalkBack bilan ham ishlaydi: tugmalar ikki marta bosish bilan faollashadi.
 
-## Run Locally
+Ovozli yozish: o'zbekcha (lotin, kirill), ruscha (tajriba tariqasida) va inglizcha.
 
-**Prerequisites:**  [Android Studio](https://developer.android.com/studio)
-
-
-1. Open Android Studio
-2. Select **Open** and choose the directory containing this project
-3. Allow Android Studio to fix any incompatibilities as it imports the project.
-4. Create a file named `.env` in the project directory and set `GEMINI_API_KEY` in that file to your Gemini API key (see `.env.example` for an example)
-5. Remove this line from the app's `build.gradle.kts` file: `signingConfig = signingConfigs.getByName("debugConfig")`
-6. Run the app on an emulator or physical device
-7. If you have already published your app in AI Studio, please [request upload key reset](https://support.google.com/googleplay/android-developer/answer/9842756#zippy=%2Crequest-an-upload-key-reset) in Google Play Console.
+## Litsenziya
+TinyASR dvigateli va modeli GPL-3.0-or-later. Ilovani tarqatsangiz, kodini ham ochiq qilishingiz kerak.

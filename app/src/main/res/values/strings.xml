@@ -1,7 +1,2 @@
-<resources>
-    <string name="app_name">Gapir</string>
-    <string name="ime_service_name">Голосовая клавиатура Gapir</string>
-    <string name="ime_subtype_uz_latin">Узбекский (Латиница / Кириллица)</string>
-    <string name="ime_subtype_ru">Русский (Голос)</string>
-    <string name="ime_subtype_en">Английский (Голос)</string>
-</resources>
+<?xml version="1.0" encoding="utf-8"?>
+<resources><string name="app_name">Klavish</string></resources>
