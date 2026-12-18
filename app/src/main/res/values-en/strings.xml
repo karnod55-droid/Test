@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Gapir</string>
+    <string name="ime_service_name">Gapir Voice Keyboard</string>
+    <string name="ime_subtype_uz_latin">Uzbek (Latin / Cyrillic)</string>
+    <string name="ime_subtype_ru">Russian (Voice)</string>
+    <string name="ime_subtype_en">English (Voice)</string>
+</resources>

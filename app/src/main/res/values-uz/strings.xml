@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Gapir</string>
+    <string name="ime_service_name">Gapir Ovozli Klaviatura</string>
+    <string name="ime_subtype_uz_latin">O‘zbekcha (Lotin / Кирилл)</string>
+    <string name="ime_subtype_ru">Русский (Ovoz)</string>
+    <string name="ime_subtype_en">English (Ovoz)</string>
+</resources>
